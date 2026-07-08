@@ -1,0 +1,10 @@
+langgraph
+google-generativeai
+python-dotenv
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+pypdf
+duckduckgo-search
